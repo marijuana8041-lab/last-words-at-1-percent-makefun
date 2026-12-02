@@ -8,7 +8,7 @@ One line, under 200 characters: the last words a phone speaks as its battery hit
 
 The entry:
 
-> Delete my browser history, water my plants, and tell the cloud thanks for the memories — all 128 gigabytes of them. I lived, I scrolled, I died at 1%.
+> Delete my browser history, water my plants, and thank the cloud for the memories — all 128 gigabytes of them. I lived, I scrolled, I died at 1%.
 
 ## Run it
 

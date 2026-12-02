@@ -8,7 +8,7 @@ Deterministic, standard library only, no network access.
 import os
 from pathlib import Path
 
-ENTRY = "Delete my browser history, water my plants, and tell the cloud thanks for the memories \u2014 all 128 gigabytes of them. I lived, I scrolled, I died at 1%."
+ENTRY = "Delete my browser history, water my plants, and thank the cloud for the memories \u2014 all 128 gigabytes of them. I lived, I scrolled, I died at 1%."
 
 MAX_CHARS = 200
 
